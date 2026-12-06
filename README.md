@@ -16,7 +16,6 @@
 - [settle-it](https://github.com/davidadamshirley/settle-it): paste a claim; returns sources, a chart and a verdict via Grok live web search
 - [grok-bot-skills-pack](https://github.com/davidadamshirley/grok-bot-skills-pack): reusable agent skill and routine templates
 - [walk-planner](https://github.com/davidadamshirley/walk-planner): free-first walking routes with lettered stops
-- [free-prize-radar](https://github.com/davidadamshirley/free-prize-radar): free-to-enter grants and competitions, ranked by deadline and prize
 
 ## Channels
 
