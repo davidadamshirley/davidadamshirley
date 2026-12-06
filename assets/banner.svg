@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="David Adam Shirley. Builder, 25+ AI agents on Grok">
+  <rect width="1200" height="400" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="1">
+    <path d="M0 330 C150 318 260 300 380 306 C500 312 560 286 680 292 C800 298 900 322 1010 312 C1090 305 1150 316 1200 322" stroke-opacity=".7"/>
+    <path d="M0 352 C200 340 330 346 470 338 C640 328 760 350 900 342 C1030 335 1120 346 1200 344" stroke-opacity=".3"/>
+    <path d="M0 374 C260 368 520 372 760 366 C960 362 1100 370 1200 368" stroke-opacity=".15"/>
+    <circle cx="1060" cy="96" r="46" stroke-opacity=".55"/>
+    <circle cx="1060" cy="96" r="66" stroke-opacity=".18"/>
+  </g>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="300" fill="#fff">
+    <text x="80" y="188" font-size="58" letter-spacing="10">DAVID ADAM SHIRLEY</text>
+    <text x="82" y="238" font-size="20" letter-spacing="7" fill-opacity=".75">BUILDER · 25+ AI AGENTS ON GROK</text>
+  </g>
+  <path d="M82 262h60" stroke="#fff" stroke-width="1"/>
+</svg>
